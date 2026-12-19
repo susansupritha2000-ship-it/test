@@ -3,3 +3,8 @@ print("Supritha")
 print("Ajith")
 print("James")
 print("Chris")
+print("26")
+print("28")
+print("32")
+print("hellooo welcome everyone")
+
