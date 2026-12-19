@@ -1,2 +1,6 @@
 print("Abhi"+"Abhishek")
 print("Supritha")
+print("Kiran"+"Kumar")
+print("Susan")
+print("Hello everyone")
+print("Date 19-Dec-2026")
